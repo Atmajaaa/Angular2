@@ -1,0 +1,46 @@
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* Social media section */
+footer section:first-child {
+  background-color: #f8f9fa;
+}
+
+footer .fab {
+  font-size: 18px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer .fab:hover {
+  color: #0d6efd; /* Bootstrap primary */
+  transform: scale(1.1);
+}
+
+/* Footer headings */
+footer h6 {
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+
+/* Footer links */
+footer a.text-reset {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a.text-reset:hover {
+  color: #0d6efd;
+}
+
+/* Contact icons */
+footer .fas {
+  color: #0d6efd;
+}
+
+/* Copyright section */
+footer .text-center.p-4 {
+  font-size: 13px;
+  background-color: rgba(0, 0, 0, 0.05);
+}
